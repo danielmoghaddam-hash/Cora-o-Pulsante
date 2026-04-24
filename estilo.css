@@ -12,7 +12,7 @@ margin: 0;
     height: 100px;
     width: 100px;
     transform: rotate(-45deg) scale(1);
-    animation: pulsar 
+    animation: pulsar 1s ease-in infinite;
 }
 .pulsante::after{
     background: red;
@@ -30,11 +30,13 @@ border-radius: 50%;
     content: '';
     position: absolute;
     top: 0;
-    left:-50%;
+    right:-50%;
 height: 100px;
 width: 100px;
 border-radius: 50%;
+
 }
+
 @keyframes pulsar {
 0% {
     transform: rotate(-45deg) scale(1);
@@ -42,8 +44,6 @@ border-radius: 50%;
 100% {
     transform: rotate(-45deg) scale(2);
 }
-
-
 
 }
 
